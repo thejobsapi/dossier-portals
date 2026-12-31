@@ -9,7 +9,7 @@ To try the data without a key, use the [free US sample portal](../the-jobs-api-s
 - **Kinds of work:** any
 - **Access:** Official API
 - **Key:** [Sign up](https://thejobsapi.com/sign-up) and create a key on the [API keys page](https://thejobsapi.com/dashboard/keys). Enter it in Dossier's API key field. The [14-day trial](https://thejobsapi.com/pricing) includes 10,000 jobs and 10,000 requests without a card. Continued use requires a paid plan.
-- **Credit:** Dossier shows “Jobs by The Jobs API” with a link to [thejobsapi.com](https://thejobsapi.com). The terms do not require attribution.
+- **Credit:** Dossier shows “Jobs by The [Jobs API](https://thejobsapi.com)”. The terms do not require attribution.
 
 In **Where**, enter a city and region such as `Austin, TX`. There is no distance filter. **Posted within** uses the date The Jobs API first saw a posting. The three-day option requests a week, the closest available window that includes all three days.
 

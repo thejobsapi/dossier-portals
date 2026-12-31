@@ -8,4 +8,4 @@ Search for a simple job title in the United States. Leave **Where** blank for th
 
 - **Access:** Official API for all kinds of US jobs.
 - **Terms:** [Terms of service](https://thejobsapi.com/terms). Keep the original posting link.
-- **Credit:** Dossier shows “Jobs by The Jobs API” with a link to [thejobsapi.com](https://thejobsapi.com).
+- **Credit:** Dossier shows “Jobs by The [Jobs API](https://thejobsapi.com)”.
